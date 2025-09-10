@@ -1,0 +1,39 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[[package]]
+name = "network-sniffer"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "scapy" },
+    { name = "scapy-http" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "scapy", specifier = ">=2.6.1" },
+    { name = "scapy-http", specifier = ">=1.8.2" },
+]
+
+[[package]]
+name = "scapy"
+version = "2.6.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/df/2f/035d3888f26d999e9680af8c7ddb7ce4ea0fd8d0e01c000de634c22dcf13/scapy-2.6.1.tar.gz", hash = "sha256:7600d7e2383c853e5c3a6e05d37e17643beebf2b3e10d7914dffcc3bc3c6e6c5", size = 2247754, upload-time = "2024-11-05T08:43:23.488Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4b/34/8695b43af99d0c796e4b7933a0d7df8925f43a8abdd0ff0f6297beb4de3a/scapy-2.6.1-py3-none-any.whl", hash = "sha256:88a998572049b511a1f3e44f4aa7c62dd39c6ea2aa1bb58434f503956641789d", size = 2420670, upload-time = "2024-11-05T08:43:21.285Z" },
+]
+
+[[package]]
+name = "scapy-http"
+version = "1.8.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "scapy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/5b/b8/959f95e991d7cfc967d8999a73fd63f78fbf6936e17f037ac551317d85b9/scapy-http-1.8.2.tar.gz", hash = "sha256:ff5e9fd8bb1b845e4b93501545c331e1005804796db3198d9dd83ae07dd900c5", size = 4885, upload-time = "2018-07-31T05:49:07.225Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/eb/e6/9a02b26ff87089a777665517e562f6f1d9770abdf141b0d085f130e64765/scapy_http-1.8.2-py3-none-any.whl", hash = "sha256:55a9f9eabc0dc9d2629fda10057673d26711ca859c3a4e7a1b06a2081d6a35c0", size = 3920, upload-time = "2018-07-31T05:49:06.138Z" },
+]
